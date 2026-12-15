@@ -1,0 +1,4 @@
+method,baseline,gap,placebo_gap,placebo_rmse,revenue_change,contribution_cost_060,contribution_cost_080
+DiD,36.03175,4.71825,16.98810,17.42088,2.99389,0.16294,-0.78071
+Synthetic control,41.15385,-0.40385,8.57850,9.27506,-2.02578,-1.78346,-1.70269
+CausalImpact,34.43824,6.31176,15.43176,17.15710,4.55552,0.76847,-0.49388

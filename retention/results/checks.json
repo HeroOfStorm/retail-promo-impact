@@ -1,0 +1,18 @@
+{
+  "test_n": 2113,
+  "train_n": 4930,
+  "forest_pp": 4.161190646042982,
+  "truth_pp": 3.916649136234307,
+  "naive_train_pp": -8.18303040440083,
+  "train_truth_pp": 3.9211112245008852,
+  "min_propensity": 0.13961940753566882,
+  "max_propensity": 0.7751951033537122,
+  "adjustment": [
+    "flexible",
+    "monthly",
+    "tenure"
+  ],
+  "adjusted_pp": 4.448654569861407,
+  "random_common_cause": 4.445951254876763,
+  "placebo_treatment_refuter": 0.20035475217359774
+}

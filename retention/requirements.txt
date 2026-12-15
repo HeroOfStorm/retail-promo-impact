@@ -1,0 +1,8 @@
+econml==0.16.0
+dowhy==0.14
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.6.1
+matplotlib==3.10.8
+statsmodels==0.15.0

@@ -1,5 +1,9 @@
 # Can retail promotions predict sales? Did a price cut cause them?
 
+**Second project · [Who should get a retention credit?](retention/README.md)**
+
+An EconML and DoWhy study of discount targeting, with a separate check on a randomized email experiment.
+
 **Forecasting.** For 20 Rossmann stores, including the promotion calendar reduced four-week forecast error from **15.9% to 10.4%**. I would use that calendar when the schedule is available in advance.
 
 **Pricing.** For one Walmart product, the apparent sales effect was larger on a date when the price never changed. I would leave incremental revenue out of the business case until a controlled pilot confirms the effect.

@@ -1,0 +1,9 @@
+outcome,group,lift_pp,lower_pp,upper_pp
+visit,Top half,6.839417,5.769133,7.909701
+visit,Bottom half,5.784786,4.689507,6.880065
+visit,Top minus bottom,1.054631,-0.476755,2.586017
+visit,All,6.313484,5.547825,7.079144
+conversion,Top half,0.639453,0.362046,0.916861
+conversion,Bottom half,0.238039,-0.067547,0.543625
+conversion,Top minus bottom,0.401415,-0.011305,0.814135
+conversion,All,0.439099,0.232812,0.645386

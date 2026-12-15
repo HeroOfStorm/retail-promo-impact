@@ -1,0 +1,232 @@
+{
+  "estimates": {
+    "DiD": {
+      "units_without_offer": 13581.080128205129,
+      "incremental_units": 1307.9198717948711,
+      "lift_pct": 9.630455453087183,
+      "delta_pln": -4425.641025641031,
+      "break_even_pct": 14.28571428571428,
+      "holdout_rmse": 19.725678048934487,
+      "fake_lift_pct": -0.6161894645783983,
+      "pretrend_per_week": -0.11006170205199306,
+      "pre_rmse": 27.347066918667462,
+      "post_pre_rmse_ratio": 4.057349444947832
+    },
+    "Synthetic control": {
+      "units_without_offer": 13706.921696538167,
+      "incremental_units": 1182.0783034618325,
+      "lift_pct": 8.623951676621733,
+      "delta_pln": -5432.37357230534,
+      "break_even_pct": 14.28571428571428,
+      "holdout_rmse": 20.42906475633264,
+      "fake_lift_pct": 1.074185130834726,
+      "pretrend_per_week": 0.06806581452965704,
+      "pre_rmse": 21.64849680024918,
+      "post_pre_rmse_ratio": 4.621303758220688
+    }
+  },
+  "placebo_ratios": [
+    1.28607299278758,
+    1.371759130095923,
+    1.5211377524152978,
+    0.7767243200259044,
+    0.8642875536205634,
+    1.2636409904267616,
+    0.9171223426302122,
+    0.7899846098212812,
+    1.3080140297066005,
+    1.5118392744241316,
+    0.8107188699719011,
+    1.3555555578557124,
+    0.9229234040566202,
+    0.7267902856034893,
+    1.129898634077074,
+    1.1333724408404666,
+    1.032028615053802,
+    1.0371411963679253,
+    1.3548084090195256,
+    1.0368628587445292,
+    0.8814696404655914,
+    1.8417609275190316,
+    1.119974392109799,
+    1.36461152104625
+  ],
+  "pilot_rank": 1,
+  "leave_one_out": [
+    {
+      "units_without_offer": 13706.928685085579,
+      "incremental_units": 1182.0713149144212,
+      "lift_pct": 8.623896294146661,
+      "delta_pln": -5432.42948068463,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13706.919359919539,
+      "incremental_units": 1182.0806400804613,
+      "lift_pct": 8.623970193747454,
+      "delta_pln": -5432.3548793563095,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13706.927477175632,
+      "incremental_units": 1182.0725228243682,
+      "lift_pct": 8.623905866524218,
+      "delta_pln": -5432.419817405054,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13704.670274612443,
+      "incremental_units": 1184.3297253875571,
+      "lift_pct": 8.641796567564985,
+      "delta_pln": -5414.362196899543,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13702.902879862468,
+      "incremental_units": 1186.0971201375323,
+      "lift_pct": 8.655809141584147,
+      "delta_pln": -5400.223038899741,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13708.281328887068,
+      "incremental_units": 1180.7186711129325,
+      "lift_pct": 8.613177996462905,
+      "delta_pln": -5443.25063109654,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13705.200288110866,
+      "incremental_units": 1183.7997118891344,
+      "lift_pct": 8.637595124502262,
+      "delta_pln": -5418.602304886925,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13694.605351505232,
+      "incremental_units": 1194.3946484947683,
+      "lift_pct": 8.721643434313986,
+      "delta_pln": -5333.842812041854,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13706.93057418826,
+      "incremental_units": 1182.06942581174,
+      "lift_pct": 8.62388132349421,
+      "delta_pln": -5432.444593506079,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13706.91872615793,
+      "incremental_units": 1182.08127384207,
+      "lift_pct": 8.623975216152813,
+      "delta_pln": -5432.34980926344,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13706.915341611968,
+      "incremental_units": 1182.084658388032,
+      "lift_pct": 8.624002037857604,
+      "delta_pln": -5432.322732895744,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13706.920129669195,
+      "incremental_units": 1182.0798703308046,
+      "lift_pct": 8.62396409367079,
+      "delta_pln": -5432.361037353563,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13706.92527794428,
+      "incremental_units": 1182.0747220557205,
+      "lift_pct": 8.623923294874803,
+      "delta_pln": -5432.402223554236,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13710.944827632768,
+      "incremental_units": 1178.0551723672324,
+      "lift_pct": 8.592078716508311,
+      "delta_pln": -5464.55862106214,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13706.920887160371,
+      "incremental_units": 1182.0791128396286,
+      "lift_pct": 8.623958090740214,
+      "delta_pln": -5432.367097282971,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13726.041160555089,
+      "incremental_units": 1162.958839444911,
+      "lift_pct": 8.472645723859106,
+      "delta_pln": -5585.3292844407115,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13706.920258171307,
+      "incremental_units": 1182.079741828693,
+      "lift_pct": 8.623963075323227,
+      "delta_pln": -5432.362065370457,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13706.930874275566,
+      "incremental_units": 1182.0691257244343,
+      "lift_pct": 8.623878945379948,
+      "delta_pln": -5432.446994204525,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13706.924247465631,
+      "incremental_units": 1182.0757525343688,
+      "lift_pct": 8.62393146115863,
+      "delta_pln": -5432.39397972505,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13706.923088058622,
+      "incremental_units": 1182.076911941378,
+      "lift_pct": 8.623940649168716,
+      "delta_pln": -5432.3847044689755,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13706.70812958685,
+      "incremental_units": 1182.2918704131498,
+      "lift_pct": 8.625644168063173,
+      "delta_pln": -5430.6650366948015,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13689.68217480737,
+      "incremental_units": 1199.3178251926292,
+      "lift_pct": 8.760742651861486,
+      "delta_pln": -5294.457398458966,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13721.724083815616,
+      "incremental_units": 1167.2759161843842,
+      "lift_pct": 8.506772975862065,
+      "delta_pln": -5550.7926705249265,
+      "break_even_pct": 14.28571428571428
+    },
+    {
+      "units_without_offer": 13706.924523748707,
+      "incremental_units": 1182.0754762512934,
+      "lift_pct": 8.623929271684695,
+      "delta_pln": -5432.396189989653,
+      "break_even_pct": 14.28571428571428
+    }
+  ],
+  "simulation_truth": {
+    "units_without_offer": 13658.0,
+    "incremental_units": 1231.0,
+    "lift_pct": 9.013032654854293,
+    "delta_pln": -5041.0,
+    "break_even_pct": 14.28571428571428
+  }
+}
